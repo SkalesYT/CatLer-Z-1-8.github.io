@@ -18,7 +18,7 @@ If you would like to use this, please subscribe {You don't need to but please do
 > Discord Server for this Site (Questions, Suggestions, etc. Also some voting for the site): https://discord.eaglercraft.win or https://discord.gg/czV7M8JXXM
 
 ### Links:
-- https://www.eaglercraft.win
+- https://www.eaglercraft.win      - https://www.youtube.com/@Empurrrrrrr_Cat-MC  <---- This is my channel!
 
 > [!IMPORTANT]
 > **I am not affiliated, own, or work at Eagtek, Eaglercraft, Mojang, Microsoft, or Minecraft. I solely host these sites but have not made, worked on, or am affiliated with eaglercraft. I AM NOT PART OF ANY BUESNESS WITH THESE COMPANYS. ONLY MAKING THIS FOR FUN**
