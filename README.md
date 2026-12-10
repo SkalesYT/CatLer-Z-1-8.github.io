@@ -23,3 +23,5 @@ If you would like to use this, please subscribe {You don't need to but please do
 > [!IMPORTANT]
 > **I am not affiliated, own, or work at Eagtek, Eaglercraft, Mojang, Microsoft, or Minecraft. I solely host these sites but have not made, worked on, or am affiliated with eaglercraft. I AM NOT PART OF ANY BUESNESS WITH THESE COMPANYS. ONLY MAKING THIS FOR FUN**
   
+> [!INFORMATION]
+> Please know I don't have much time for working on this project so it may not be updated much and this would be my first project!
