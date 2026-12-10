@@ -1,14 +1,9 @@
-# EaglerCraftX
-EaglerCraftX Client for 1.8 (+ 1.5.2 Options)  
-contact@eaglercraft.win  
-admins@eaglercraft.win  
-developers@eaglercraft.win  
-partnerships@eaglercraft.win
-
+#CatLer-Z-
+This is only experimental and does not support 1.20+ [STILL IN DEV]
 > [!NOTE]
-> If you fork or use this repository code, please credit me.
+> This was created by Empurrrrrrr_Cat, a YouTuber, and he made this for his friends at school. {ORIGINAL BY: Kalibara4}
 
-You are welcome to open a pull request to contribute
+If you would like to use this, please subscribe {You don't need to but please do!}
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=eaglercraftx1-8&label=Repository%20views&color=0e75b6&style=flat" alt="eaglercraftx1-8" /> (If you fork this repository the views add up from the forks unless you remove this in your fork)</p>
 
@@ -18,8 +13,6 @@ You are welcome to open a pull request to contribute
 > [!WARNING]
 > If you choose to use the pull GitHub app, it deletes all the changes you made when it syncs to a new commit; so you should backup your changes.
 
-## Contributors
-[![Contrib](https://contrib.rocks/image?repo=eaglercraftx1-8/eaglercraftx1-8.github.io)](https://github.com/eaglercraftx1-8/eaglercraftx1-8.github.io/graphs/contributors)
 
 > [!TIP]
 > Discord Server for this Site (Questions, Suggestions, etc. Also some voting for the site): https://discord.eaglercraft.win or https://discord.gg/czV7M8JXXM
@@ -28,8 +21,5 @@ You are welcome to open a pull request to contribute
 - https://www.eaglercraft.win
 
 > [!IMPORTANT]
-> **I am not affiliated, own, or work at Eagtek, Eaglercraft, Mojang, Microsoft, or Minecraft. I solely host these sites but have not made, worked on, or am affiliated with eaglercraft.**
-
-> [!CAUTION]
-> You may get DMCA'ed by Minecraft which is why I added the message above. **Remove at your own risk!**.
+> **I am not affiliated, own, or work at Eagtek, Eaglercraft, Mojang, Microsoft, or Minecraft. I solely host these sites but have not made, worked on, or am affiliated with eaglercraft. I AM NOT PART OF ANY BUESNESS WITH THESE COMPANYS. ONLY MAKING THIS FOR FUN**
   
